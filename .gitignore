@@ -1,0 +1,30 @@
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+venv/
+.env/
+.env
+.env.*
+
+# Streamlit state
+.streamlit/
+
+# Dataset and artifacts
+data/*.csv
+data/*.data
+*.pkl
+*.joblib
+
+# IDEs and editors
+.vscode/
+.idea/
+*.sublime-workspace
+*.sublime-project
+
+# Logs and system files
+*.log
+.DS_Store
+Thumbs.db
